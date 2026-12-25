@@ -1,0 +1,5 @@
+/* Off the Clock: teal panel and hazard yellow, taken from the game. */
+.otc-hero { background: linear-gradient(130deg, #14282a, #1f3a3c 62%, #2a4d4c); }
+.otc-hero .detail-copy h1 em { color: #ffd34d; }
+.otc-cover { position: relative; z-index: 2; display: block; width: 100%; height: auto; border: 6px solid #0f1c1d; border-radius: 22px; box-shadow: 0 30px 65px #06101073; }
+@media (max-width: 980px) { .otc-hero .detail-art { min-height: 0; margin: 18px 0 14px; } }

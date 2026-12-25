@@ -146,16 +146,18 @@
       button.setAttribute("aria-pressed", String(button.dataset.themeChoice === selected));
     });
     const themeTag = document.querySelector('meta[name="theme-color"]');
-    const keyframe = document.body.dataset.app === "keyframe";
-    if (themeTag) themeTag.content = selected === "dark" ? (keyframe ? "#060706" : "#0d1917") : (keyframe ? "#eef0e7" : "#e9e7db");
-    save("mertcan-site-theme", selected);
+    const [dark, light] = { keyframe: ["#060706", "#eef0e7"], highbird: ["#2a1408", "#ff7a1a"] }[document.body.dataset.app] || ["#0d1917", "#e9e7db"];
+    if (themeTag) themeTag.content = selected === "dark" ? dark : light;
   }
 
   applyLanguage(currentLanguage);
-  applyTheme(storedTheme() === "light" ? "light" : "dark");
+  applyTheme(storedTheme() || (document.body.dataset.app === "highbird" ? "light" : "dark"));
   languageSelect?.addEventListener("change", (event) => applyLanguage(event.target.value));
   document.querySelectorAll("[data-theme-choice]").forEach((button) => {
-    button.addEventListener("click", () => applyTheme(button.dataset.themeChoice));
+    button.addEventListener("click", () => {
+      applyTheme(button.dataset.themeChoice);
+      save("mertcan-site-theme", button.dataset.themeChoice); // only a choice is kept: each app has its own first look
+    });
   });
   document.querySelectorAll("[data-app-store]").forEach((link) => { link.href = appStoreUrl; });
 
