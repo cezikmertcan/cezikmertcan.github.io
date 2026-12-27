@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#cfe0ef">
+    <title data-title="giDetail">Grain Isles</title>
+    <meta name="description" data-description="giDetail" content="A cozy puzzle about hungry birds and one small pond. 500 levels on 25 islands.">
+    <meta property="og:title" content="Grain Isles">
+    <meta property="og:description" content="A cozy puzzle about hungry birds and one small pond. 500 levels on 25 islands.">
+    <meta property="og:image" content="https://cezikmertcan.github.io/assets/grain-isles-icon.png">
+    <link rel="icon" type="image/png" href="/assets/grain-isles-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <link rel="stylesheet" href="/assets/home.css">
+    <link rel="stylesheet" href="/assets/grain-isles.css">
+    <link rel="stylesheet" href="/assets/highbird.css">
+  </head>
+  <body data-page="giDetail" data-app="grain-isles">
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="/" aria-label="Highbird Games">
+          <img src="/assets/highbird/icon.png" alt="">
+          <span>Highbird Games</span>
+        </a>
+        <div class="header-right">
+          <nav class="top-nav" aria-label="Main navigation" data-i18n-aria="ui.navLabel">
+            <a href="/" data-i18n="nav.home">Home</a>
+            <a href="/grain-isles/support/" data-i18n="footer.support">Support</a>
+            <a href="/grain-isles/privacy/" data-i18n="footer.privacy">Privacy</a>
+          </nav>
+          <div class="site-tools">
+            <label class="sr-only" id="language-select-label" for="language-select" data-i18n="ui.languageLabel">Language</label>
+            <select class="language-picker" id="language-select" aria-labelledby="language-select-label" aria-label="Language" data-language-picker>
+              <option value="en">EN</option><option value="tr">TR</option><option value="es">ES</option><option value="fr">FR</option><option value="pt">PT</option>
+            </select>
+            <div class="theme-switch" role="group" aria-label="Color theme" data-i18n-aria="ui.themeLabel">
+              <button class="theme-option" type="button" data-theme-choice="light" aria-label="Light mode" data-i18n-aria="ui.lightMode" aria-pressed="false" title="Light mode" data-i18n-title="ui.lightMode">
+                <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="3.5"/><path d="M10 1.5v2M10 16.5v2M1.5 10h2M16.5 10h2M4 4l1.4 1.4M14.6 14.6 16 16M16 4l-1.4 1.4M5.4 14.6 4 16"/></svg><span data-i18n="ui.light">Light</span>
+              </button>
+              <button class="theme-option" type="button" data-theme-choice="dark" aria-label="Dark mode" data-i18n-aria="ui.darkMode" aria-pressed="true" title="Dark mode" data-i18n-title="ui.darkMode">
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M16.6 12.8A7.2 7.2 0 0 1 7.2 3.4a7.4 7.4 0 1 0 9.4 9.4Z"/></svg><span data-i18n="ui.dark">Dark</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="gi-hero" aria-labelledby="home-title">
+        <div class="gi-copy" data-reveal>
+          <p class="gi-kicker" data-i18n="gi.kicker">New look, new game</p>
+          <h1 id="home-title"><img src="/assets/grain-isles/logo.webp" width="640" height="465" alt="Grain Isles"></h1>
+          <p class="gi-slogan"><span data-i18n="gi.title1">Plenty of seeds,</span> <span data-i18n="gi.title2">not much room.</span></p>
+          <p class="gi-intro" data-i18n="gi.intro">Every picture is made of seeds, and every bird eats its own color. The more it eats, the bigger it gets. A full bird flies off and makes room for the next.</p>
+          <div class="home-actions">
+            <span class="gi-soon" data-i18n="gi.soon">Coming soon to the App Store</span>
+          </div>
+          <a class="hb-by" href="/"><img src="/assets/highbird/icon.png" alt=""><span>Highbird Games</span></a>
+        </div>
+        <div class="gi-art">
+          <img class="gi-play" src="/assets/grain-isles/play.jpg" width="560" height="1218" alt="Grain Isles level: birds in a pond below a picture made of seeds" data-i18n-alt="gi.alt">
+          <img class="gi-tiko" src="/assets/grain-isles/tiko.webp" width="420" height="442" alt="Tiko">
+          <img class="gi-friend a" src="/assets/grain-isles/friend-yellow.webp" alt="">
+          <img class="gi-friend b" src="/assets/grain-isles/friend-teal.webp" alt="">
+        </div>
+      </section>
+
+      <section class="gi-section page-shell" data-reveal>
+        <h2 class="gi-h2" data-i18n="gi.howTitle">How it plays</h2>
+        <ol class="gi-steps">
+          <li><span data-i18n="gi.how1">Slide a bird up to the seeds. It eats only its own color.</span></li>
+          <li><span data-i18n="gi.how2">It grows as it eats and squeezes the others. Once full, it flies away.</span></li>
+          <li><span data-i18n="gi.how3">When the seeds are gone before the time is, the level is yours.</span></li>
+        </ol>
+      </section>
+      <section class="gi-section page-shell" data-reveal>
+        <h2 class="gi-h2" data-i18n="gi.islesTitle">25 islands, 500 levels</h2>
+        <p class="gi-lead" data-i18n="gi.islesBody">Snow, a harbor, a greenhouse, a funfair: Tiko the owl visits them all, and every island has a new surprise.</p>
+        <ul class="gi-isles">
+          <li><img src="/assets/grain-isles/isles/cube.webp" width="340" height="340" alt="" loading="lazy"><span data-i18n="gi.isle.cube">Green Island</span></li>
+          <li><img src="/assets/grain-isles/isles/snow.webp" width="340" height="340" alt="" loading="lazy"><span data-i18n="gi.isle.snow">Snow Island</span></li>
+          <li><img src="/assets/grain-isles/isles/harbor.webp" width="340" height="340" alt="" loading="lazy"><span data-i18n="gi.isle.harbor">Chain Harbor</span></li>
+          <li><img src="/assets/grain-isles/isles/forest.webp" width="340" height="340" alt="" loading="lazy"><span data-i18n="gi.isle.forest">Forest Island</span></li>
+          <li><img src="/assets/grain-isles/isles/coral.webp" width="340" height="340" alt="" loading="lazy"><span data-i18n="gi.isle.coral">Coral Island</span></li>
+          <li><img src="/assets/grain-isles/isles/lavender.webp" width="340" height="340" alt="" loading="lazy"><span data-i18n="gi.isle.lavender">Lavender Hill</span></li>
+          <li><img src="/assets/grain-isles/isles/music.webp" width="340" height="340" alt="" loading="lazy"><span data-i18n="gi.isle.music">Music Isle</span></li>
+          <li><img src="/assets/grain-isles/isles/camp.webp" width="340" height="340" alt="" loading="lazy"><span data-i18n="gi.isle.camp">Camp Lake</span></li>
+          <li><img src="/assets/grain-isles/isles/garden.webp" width="340" height="340" alt="" loading="lazy"><span data-i18n="gi.isle.garden">Butterfly Garden</span></li>
+          <li><img src="/assets/grain-isles/isles/fair.webp" width="340" height="340" alt="" loading="lazy"><span data-i18n="gi.isle.fair">Old Fairground</span></li>
+        </ul>
+      </section>
+      <section class="gi-section page-shell" data-reveal>
+        <h2 class="gi-h2" data-i18n="gi.shotsTitle">A closer look</h2>
+        <ul class="gi-shots" tabindex="0">
+          <li><img src="/assets/grain-isles/shots/en/1.jpg" width="520" height="1131" alt="Grain Isles screenshot 1" data-i18n-alt="gi.shot" data-shot="1" data-shot-base="/assets/grain-isles/shots"></li>
+          <li><img src="/assets/grain-isles/shots/en/2.jpg" width="520" height="1131" alt="Grain Isles screenshot 2" data-i18n-alt="gi.shot" data-shot="2" data-shot-base="/assets/grain-isles/shots"></li>
+          <li><img src="/assets/grain-isles/shots/en/3.jpg" width="520" height="1131" alt="Grain Isles screenshot 3" data-i18n-alt="gi.shot" data-shot="3" data-shot-base="/assets/grain-isles/shots"></li>
+          <li><img src="/assets/grain-isles/shots/en/4.jpg" width="520" height="1131" alt="Grain Isles screenshot 4" data-i18n-alt="gi.shot" data-shot="4" data-shot-base="/assets/grain-isles/shots"></li>
+          <li><img src="/assets/grain-isles/shots/en/5.jpg" width="520" height="1131" alt="Grain Isles screenshot 5" data-i18n-alt="gi.shot" data-shot="5" data-shot-base="/assets/grain-isles/shots"></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Highbird Games · <span data-i18n="footer.copyright">© 2026 Mertcan Çezik</span></span>
+      <div class="footer-groups">
+        <nav aria-label="Grain Isles links" data-i18n-aria="footer.giLabel">
+          <strong>Grain Isles</strong>
+          <a href="/grain-isles/support/" data-i18n="footer.support">Support</a>
+          <a href="/grain-isles/privacy/" data-i18n="footer.privacy">Privacy</a>
+        </nav>
+      </div>
+    </footer>
+    <script src="/assets/keyframe-copy.js" defer></script>
+    <script src="/assets/grain-isles-copy.js" defer></script>
+    <script src="/assets/site.js" defer></script>
+  </body>
+</html>

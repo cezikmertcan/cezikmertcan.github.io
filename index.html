@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#ff7a1a">
     <title data-title="home">Highbird Games — Colorful games for small breaks</title>
-    <meta name="description" data-description="home" content="Highbird Games makes colorful games for small breaks. See Off the Clock, plus the apps Keyframe and Focus Flow.">
+    <meta name="description" data-description="home" content="Highbird Games makes colorful games for small breaks. See Grain Isles, plus the apps Keyframe and Focus Flow.">
     <meta property="og:title" content="Highbird Games — Colorful games for small breaks">
-    <meta property="og:description" content="Highbird Games makes colorful games for small breaks. See Off the Clock, plus the apps Keyframe and Focus Flow.">
+    <meta property="og:description" content="Highbird Games makes colorful games for small breaks. See Grain Isles, plus the apps Keyframe and Focus Flow.">
     <meta property="og:image" content="https://cezikmertcan.github.io/assets/highbird/icon.png">
     <link rel="icon" type="image/png" href="/assets/highbird/icon.png">
     <link rel="stylesheet" href="/assets/site.css">
@@ -24,6 +24,7 @@
         <div class="header-right">
           <nav class="top-nav" aria-label="Main navigation" data-i18n-aria="ui.navLabel">
             <a href="#featured" data-i18n="nav.collection">Collection</a>
+            <a href="/grain-isles/" data-i18n="nav.grain">Grain Isles</a>
             <a href="/off-the-clock/" data-i18n="nav.otc">Off the Clock</a>
             <a href="/keyframe/" data-i18n="nav.keyframe">Keyframe</a>
             <a href="/focus-flow/" data-i18n="nav.focus">Focus Flow</a>
@@ -51,25 +52,36 @@
         <div data-reveal>
           <img class="hb-mark" src="/assets/highbird/mark.png" width="420" height="420" alt="">
           <h1 id="home-title" data-i18n="hb.title">Colorful games for small breaks.</h1>
-          <p data-i18n="hb.intro">Now playing: Off the Clock, an idle hero game set in a lab after hours. Take a look through the bird’s eye.</p>
+          <p data-i18n="hb.intro">Our game is Grain Isles, a puzzle about hungry birds and one small pond. Take a look through the bird’s eye.</p>
           <div class="home-actions">
-            <a class="primary-link" href="/off-the-clock/"><span data-i18n="otc.meet">See the game</span><span class="arrow" aria-hidden="true">→</span></a>
-            <a class="hb-play" href="https://cezikmertcan.itch.io/off-the-clock" target="_blank" rel="noopener" data-i18n="otc.play">Play in your browser ↗</a>
+            <a class="primary-link" href="/grain-isles/"><span data-i18n="gi.meet">See the game</span><span class="arrow" aria-hidden="true">→</span></a>
+            <span class="hb-play" data-i18n="gi.soon">Coming soon to the App Store</span>
           </div>
         </div>
-        <a class="hb-eye" href="/off-the-clock/" aria-label="Off the Clock">
+        <a class="hb-eye" href="/grain-isles/" aria-label="Grain Isles">
           <span class="hb-eye-view"></span>
-          <img class="hb-eye-logo" src="/assets/off-the-clock/logo.webp" width="1033" height="700" alt="">
-          <img class="hb-eye-hero" src="/assets/off-the-clock/janitor.webp" width="476" height="700" alt="">
+          <img class="hb-eye-logo" src="/assets/grain-isles/logo.webp" width="640" height="465" alt="">
+          <img class="hb-eye-hero" src="/assets/grain-isles/tiko.webp" width="420" height="442" alt="">
         </a>
       </section>
 
       <section class="home-collection page-shell" id="featured" aria-labelledby="featured-title" data-reveal>
         <div class="collection-heading">
           <h2 class="hb-h2" id="featured-title" data-i18n="home.collection">In the collection</h2>
-          <span class="item-count">03 <span>/</span> 03</span>
+          <span class="item-count">04 <span>/</span> 04</span>
         </div>
         <div class="home-app-list">
+        <a class="home-app-card" href="/grain-isles/">
+          <div class="home-app-main">
+            <img class="home-app-icon" src="/assets/grain-isles-icon.png" alt="">
+            <div class="home-app-copy">
+              <p class="home-app-category" data-i18n="gi.category">PUZZLE GAME · IOS</p>
+              <h2>Grain Isles</h2>
+              <p data-i18n="gi.card">Hungry birds, one small pond and pictures made of seeds.</p>
+            </div>
+          </div>
+          <span class="home-app-link"><span data-i18n="gi.exploreGame">Explore the game</span><span aria-hidden="true">↗</span></span>
+        </a>
         <a class="home-app-card" href="/off-the-clock/">
           <div class="home-app-main">
             <img class="home-app-icon" src="/assets/off-the-clock-icon.png" alt="">
@@ -110,6 +122,11 @@
     <footer class="site-footer">
       <span>Highbird Games · <span data-i18n="footer.copyright">© 2026 Mertcan Çezik</span></span>
       <div class="footer-groups">
+        <nav aria-label="Grain Isles links" data-i18n-aria="footer.giLabel">
+          <strong>Grain Isles</strong>
+          <a href="/grain-isles/support/" data-i18n="footer.support">Support</a>
+          <a href="/grain-isles/privacy/" data-i18n="footer.privacy">Privacy</a>
+        </nav>
         <nav aria-label="Off the Clock links" data-i18n-aria="footer.otcLabel">
           <strong>Off the Clock</strong>
           <a href="/off-the-clock/support/" data-i18n="footer.support">Support</a>
@@ -131,6 +148,7 @@
     </footer>
     <script src="/assets/keyframe-copy.js" defer></script>
     <script src="/assets/highbird-copy.js" defer></script>
+    <script src="/assets/grain-isles-copy.js" defer></script>
     <script src="/assets/site.js" defer></script>
   </body>
 </html>

@@ -55,7 +55,7 @@ html[data-theme="dark"] body.hb :focus-visible { outline-color: #fff !important;
 
 /* the game seen through the bird's eye */
 .hb-eye { position: relative; display: block; width: min(480px, 84vw); aspect-ratio: 1; justify-self: center; }
-.hb-eye-view { position: absolute; inset: 0; border-radius: 50%; background: #10161a url("/assets/off-the-clock/bg.webp") 58% 30% / cover; box-shadow: 0 0 0 10px #fff; animation: hb-iris .9s cubic-bezier(.3, .9, .4, 1) .15s backwards; }
+.hb-eye-view { position: absolute; inset: 0; border-radius: 50%; background: #cfe0ef url("/assets/grain-isles/pano.jpg") center / cover; box-shadow: 0 0 0 10px #fff; animation: hb-iris .9s cubic-bezier(.3, .9, .4, 1) .15s backwards; }
 @keyframes hb-iris { from { transform: scale(.04); } }
 .hb-eye img { position: absolute; height: auto; filter: drop-shadow(0 10px 14px rgba(60, 30, 120, .3)); animation: hb-in .5s ease .8s backwards; }
 @keyframes hb-in { from { opacity: 0; transform: translateY(16px); } }

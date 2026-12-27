@@ -146,12 +146,12 @@
       button.setAttribute("aria-pressed", String(button.dataset.themeChoice === selected));
     });
     const themeTag = document.querySelector('meta[name="theme-color"]');
-    const [dark, light] = { keyframe: ["#060706", "#eef0e7"], highbird: ["#2a1408", "#ff7a1a"] }[document.body.dataset.app] || ["#0d1917", "#e9e7db"];
+    const [dark, light] = { keyframe: ["#060706", "#eef0e7"], highbird: ["#2a1408", "#ff7a1a"], "grain-isles": ["#142a2c", "#cfe0ef"] }[document.body.dataset.app] || ["#0d1917", "#e9e7db"];
     if (themeTag) themeTag.content = selected === "dark" ? dark : light;
   }
 
   applyLanguage(currentLanguage);
-  applyTheme(storedTheme() || (document.body.dataset.app === "highbird" ? "light" : "dark"));
+  applyTheme(storedTheme() || (["highbird", "grain-isles"].includes(document.body.dataset.app) ? "light" : "dark"));
   languageSelect?.addEventListener("change", (event) => applyLanguage(event.target.value));
   document.querySelectorAll("[data-theme-choice]").forEach((button) => {
     button.addEventListener("click", () => {
