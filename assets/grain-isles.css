@@ -79,7 +79,6 @@ html[data-theme="dark"] .gi-hero::after { background: linear-gradient(transparen
 .gi-slogan span { display: inline-block; }
 .gi-intro { max-width: 460px; margin: 0 auto; font-size: 19px; font-weight: 600; line-height: 1.45; text-wrap: balance; }
 .gi-copy .home-actions { justify-content: center; margin-top: 24px; }
-.gi-soon { padding: 9px 20px; border-radius: 999px; background: rgba(255, 255, 255, .86); color: #1f4d3f; font-weight: 700; }
 .gi-art { position: relative; justify-self: center; width: min(300px, 70vw); }
 .gi-play { display: block; width: 100%; height: auto; border: 7px solid #fff; border-radius: 40px; box-shadow: 0 8px 0 #e0c695, 0 30px 50px rgba(40, 50, 50, .35); }
 .gi-tiko { position: absolute; right: -44%; top: 34%; width: 58%; height: auto; animation: gi-float 5s ease-in-out infinite; }

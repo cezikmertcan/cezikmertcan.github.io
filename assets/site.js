@@ -99,7 +99,8 @@
   };
 
   const languageSelect = document.querySelector("[data-language-picker]");
-  let currentLanguage = supported.includes(storedLanguage()) ? storedLanguage() : "en";
+  const linkLanguage = new URLSearchParams(location.search).get("lang"); // ?lang=tr in a shared link
+  let currentLanguage = [linkLanguage, storedLanguage()].find((language) => supported.includes(language)) || "en";
 
   function applyLanguage(language) {
     currentLanguage = supported.includes(language) ? language : "en";
